@@ -1,0 +1,201 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to GREEN AI</title>
+  <style>
+    body {
+      font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .header {
+      background: linear-gradient(135deg, #2c5530 0%, #4ade80 100%);
+      color: white;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .content {
+      padding: 32px 24px;
+    }
+
+    .welcome-message {
+      font-size: 18px;
+      color: #1f2937;
+      margin-bottom: 16px;
+    }
+
+    .highlight {
+      color: #2c5530;
+      font-weight: 600;
+    }
+
+    .email-badge {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      background: #2c5530;
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 8px;
+      margin: 24px 0;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .button:hover {
+      background: #1e3a20;
+    }
+
+    .features {
+      background: #f9fafb;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+
+    .features h3 {
+      margin: 0 0 12px 0;
+      color: #1f2937;
+      font-size: 16px;
+    }
+
+    .features ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #4b5563;
+    }
+
+    .features li {
+      margin-bottom: 8px;
+    }
+
+    .footer {
+      background: #f8f9fa;
+      padding: 24px;
+      text-align: center;
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .footer p {
+      margin: 4px 0;
+    }
+
+    .support-link {
+      color: #2c5530;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🌱 Welcome to GREEN AI</h1>
+    </div>
+    <div class="content">
+      <p class="welcome-message">
+        Hello <span class="highlight">{{#if fullName}}{{fullName}}{{else}}there{{/if}}</span>!
+      </p>
+      <p>
+        Welcome to the GREEN AI Platform! We're thrilled to have you join our
+        community of sustainability professionals working towards a greener
+        future.
+      </p>
+
+      <div class="email-badge">
+        <strong>Your account is ready:</strong> {{email}}
+      </div>
+
+      {{#if tempPassword}}
+      <div class="email-badge">
+        <strong>Your temporary password:</strong> {{tempPassword}}
+      </div>
+      <p style="color: #dc2626; font-size: 14px; margin: 16px 0">
+        <strong>Important:</strong> Please change your password after your
+        first login for security purposes.
+      </p>
+      {{/if}}
+
+      <p>
+        Your GREEN AI account has been successfully created{{#if tempPassword}} and you're now
+        ready to start your sustainability journey with us{{else}}! You can now log in with your chosen password and
+        start your sustainability journey with us{{/if}}.
+      </p>
+
+      <div style="text-align: center">
+        <a href="{{loginUrl}}" class="button">🚀 Get Started</a>
+      </div>
+
+      <div class="features">
+        <h3>What you can do with GREEN AI:</h3>
+        <ul>
+          <li>📊 Analyze and track your Green AI certification progress</li>
+          <li>📁 Upload and manage project documentation</li>
+          <li>🎯 Get AI-powered recommendations for credit optimization</li>
+          <li>👥 Collaborate with your team on sustainability projects</li>
+          <li>📈 Generate comprehensive sustainability reports</li>
+        </ul>
+      </div>
+
+      <p>
+        If you have any questions or need assistance getting started, our
+        support team is here to help. Feel free to reach out at
+        <a href="mailto:support@greenaiaccounts.com" class="support-link">support@greenaiaccounts.com</a>.
+      </p>
+
+      <p>
+        Thank you for choosing GREEN AI to support your sustainability goals!
+      </p>
+
+      <p style="margin-top: 32px">
+        Best regards,<br />
+        <strong>The GREEN AI Team</strong>
+      </p>
+    </div>
+    <div class="footer">
+      <p><strong>© 2024 GREEN AI Platform. All rights reserved.</strong></p>
+      <p>
+        You received this email because you created an account with GREEN AI.
+      </p>
+      <p>
+        Need help? Contact us at
+        <a href="mailto:support@greenaiaccounts.com" class="support-link">support@greenaiaccounts.com</a>
+      </p>
+    </div>
+  </div>
+</body>
+
+</html>

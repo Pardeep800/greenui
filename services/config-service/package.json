@@ -1,0 +1,38 @@
+{
+  "name": "@leed-ai/config-service",
+  "version": "1.0.0",
+  "description": "Configuration management service for Green AI",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.19.0",
+    "@leed-ai/database": "workspace:*",
+    "@leed-ai/errors": "workspace:*",
+    "@leed-ai/event-bus": "workspace:*",
+    "@leed-ai/logger": "workspace:*",
+    "@leed-ai/utils": "workspace:*",
+    "@leed-ai/validators": "workspace:*",
+    "compression": "^1.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "fs": "^0.0.1-security",
+    "helmet": "^8.1.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^8.16.0",
+    "mongoose-paginate-v2": "^1.9.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "path": "^0.12.7",
+    "semver": "^7.7.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

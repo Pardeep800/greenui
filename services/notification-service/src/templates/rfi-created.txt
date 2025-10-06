@@ -1,0 +1,16 @@
+New RFI Created
+
+Requester: {{requesterName}}
+Category: {{category}}
+Credit: {{credit}}
+
+Query:
+{{query}}
+
+{{#if comments}}
+Comments:
+{{comments}}
+{{/if}}
+
+Created at: {{createdAt}}
+

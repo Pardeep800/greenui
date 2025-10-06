@@ -1,0 +1,13 @@
+{
+  "name": "@leed-ai/errors",
+  "version": "1.0.0",
+  "description": "Error handling utilities",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

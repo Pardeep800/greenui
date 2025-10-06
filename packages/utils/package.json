@@ -1,0 +1,17 @@
+{
+  "name": "@leed-ai/utils",
+  "version": "1.0.0",
+  "description": "Common utilities",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "moment": "^2.30.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

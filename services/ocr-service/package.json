@@ -1,0 +1,47 @@
+{
+  "name": "@leed-ai/ocr-service",
+  "version": "1.0.0",
+  "description": "OCR service with ChatGPT integration for LEED AI",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.28.0",
+    "@leed-ai/database": "workspace:*",
+    "@leed-ai/errors": "workspace:*",
+    "@leed-ai/event-bus": "workspace:*",
+    "@leed-ai/logger": "workspace:*",
+    "@leed-ai/utils": "workspace:*",
+    "@leed-ai/validators": "workspace:*",
+    "axios": "^1.7.9",
+    "docx": "^9.5.1",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "form-data": "^4.0.4",
+    "handlebars": "^4.7.8",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.0",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "markdown-it": "^14.1.0",
+    "marked": "^16.2.0",
+    "moment": "^2.30.1",
+    "mongoose": "^8.16.0",
+    "mongoose-paginate-v2": "^1.9.1",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "openai": "^4.76.1",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "pdf2pic": "^3.2.0",
+    "sharp": "^0.33.5",
+    "tesseract.js": "^6.0.1",
+    "uuid": "^11.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

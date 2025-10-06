@@ -1,0 +1,17 @@
+{
+  "name": "@leed-ai/database",
+  "version": "1.0.0",
+  "description": "Database utilities and connections",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.3",
+    "redis": "^4.6.11"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

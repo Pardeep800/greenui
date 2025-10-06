@@ -1,0 +1,32 @@
+🌱 Welcome to GREEN AI
+
+Hello {{fullName}}!
+
+Welcome to the GREEN AI Platform! We're thrilled to have you join our community of sustainability professionals working towards a greener future.
+
+Your account is ready: {{email}}
+
+Your temporary password: {{tempPassword}}
+
+Your GREEN AI account has been successfully created and you're now ready to start your sustainability journey with us.
+
+🚀 Get Started: {{loginUrl}}
+
+What you can do with GREEN AI:
+• 📊 Analyze and track your LEED certification progress
+• 📁 Upload and manage project documentation  
+• 🎯 Get AI-powered recommendations for credit optimization
+• 👥 Collaborate with your team on sustainability projects
+• 📈 Generate comprehensive sustainability reports
+
+If you have any questions or need assistance getting started, our support team is here to help. Feel free to reach out at support@leedai.com.
+
+Thank you for choosing GREEN AI to support your sustainability goals!
+
+Best regards,
+The GREEN AI Team
+
+© 2025 GREEN AI Platform. All rights reserved.
+You received this email because you created an account with GREEN AI.
+
+Need help? Contact us at support@leedai.com

@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organization Invitation</title>
+  <style>
+    body {
+      font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+        sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0fbf9;
+    }
+
+    .wrapper {
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #10b981;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .header {
+      padding: 24px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .header img {
+      height: 24px;
+    }
+
+    .content {
+      padding: 32px 40px;
+      color: #334155;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .content h1 {
+      font-size: 24px;
+      color: #1e293b;
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+
+    .button-container {
+      margin: 32px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #10b981;
+      color: white;
+      padding: 14px 24px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 500;
+      font-size: 16px;
+    }
+
+    .support-box {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 20px;
+      margin: 32px 0;
+      font-size: 14px;
+      color: #475569;
+      text-align: center;
+    }
+
+    .support-box a {
+      color: #10b981;
+      text-decoration: none;
+    }
+
+    .footer-text {
+      color: #475569;
+      margin-top: 32px;
+    }
+
+    .footer {
+      padding: 24px 40px;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <div class="header">
+        <!-- <img src="https://greenai2502079712.blob.core.windows.net/profile-photos/logo (1).webp" alt="Green AI Logo" /> -->
+        <span>GREEN AI</span>
+      </div>
+      <div class="content">
+        <h1>Hello {{fullName}},</h1>
+        <p>
+          You have been invited by {{inviterName}} to join
+          {{organizationName}} on GREEN AI Platform. Click below to accept the invitation.
+        </p>
+        <div class="button-container">
+          <a href="{{invitationLink}}" class="button">Accept Invitation</a>
+        </div>
+        <div class="support-box">
+          If you have any trouble in accepting the invitation or if you think
+          that you've received this email by mistake, please contact
+          <a href="mailto:support@greenaiaccounts.com">support@greenaiaccounts.com</a>
+        </div>
+        <p class="footer-text">The Green AI Team.</p>
+      </div>
+      <div class="footer">© 2025 GREEN AI. All rights reserved.</div>
+    </div>
+  </div>
+</body>
+
+</html>

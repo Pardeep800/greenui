@@ -1,0 +1,2 @@
+New RFI Created: {{category}} {{#if credit}}({{credit}}){{/if}}
+

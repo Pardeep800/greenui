@@ -1,0 +1,120 @@
+{
+  "name": "@leed-ai/auth-service",
+  "version": "2.0.0",
+  "description": "Green AI Authentication Service",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "build": "echo 'No build step required for Node.js service'",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "health": "curl -f http://localhost:3001/health || exit 1"
+  },
+  "dependencies": {
+    "@leed-ai/database": "workspace:*",
+    "@leed-ai/errors": "workspace:*",
+    "@leed-ai/event-bus": "workspace:*",
+    "@leed-ai/logger": "workspace:*",
+    "@leed-ai/validators": "workspace:*",
+    "@leed-ai/utils": "workspace:*",
+    "multer": "^1.4.5-lts.1",
+    "@azure/storage-blob": "^12.17.0",
+    "axios": "^1.10.0",
+    "bcryptjs": "^3.0.2",
+    "compression": "^1.8.0",
+    "connect-redis": "^9.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.16.0",
+    "mongoose-paginate-v2": "^1.9.1",
+    "morgan": "^1.10.0",
+    "passport": "^0.7.0",
+    "passport-azure-ad": "^4.3.5",
+    "redis": "^5.5.6",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "eslint": "^9.29.0",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-node": "^11.1.0",
+    "jest": "^30.0.2",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.0",
+    "supertest": "^7.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourcompany/leed-ai-auth-service.git"
+  },
+  "keywords": [
+    "leed",
+    "ai",
+    "authentication",
+    "azure",
+    "oauth",
+    "jwt",
+    "node.js",
+    "express"
+  ],
+  "author": "Green AI Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourcompany/leed-ai-auth-service/issues"
+  },
+  "homepage": "https://github.com/yourcompany/leed-ai-auth-service#readme",
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js",
+      "!src/**/*.test.js"
+    ],
+    "testMatch": [
+      "**/__tests__/**/*.js",
+      "**/?(*.)+(spec|test).js"
+    ],
+    "setupFilesAfterEnv": [
+      "<rootDir>/tests/setup.js"
+    ]
+  },
+  "eslintConfig": {
+    "env": {
+      "node": true,
+      "es2021": true,
+      "jest": true
+    },
+    "extends": [
+      "eslint:recommended",
+      "prettier"
+    ],
+    "parserOptions": {
+      "ecmaVersion": 12,
+      "sourceType": "module"
+    },
+    "rules": {
+      "no-console": "warn",
+      "no-unused-vars": "error",
+      "no-var": "error",
+      "prefer-const": "error"
+    }
+  }
+}

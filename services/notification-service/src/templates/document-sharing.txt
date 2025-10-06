@@ -1,0 +1,29 @@
+Green AI - Your Documents Are Ready
+=====================================
+
+Project: {{projectName}}
+Project Type: {{projectType}}
+Status: {{documentsGenerationStatus}}
+
+{{#if message}}
+{{message}}
+{{else}}
+Your Green AI documents have been successfully generated and are ready for review. You can access all documents using the links below.
+{{/if}}
+
+AVAILABLE DOCUMENTS:
+{{#each documents}}
+- {{fileName this}}
+  {{urlOf this}}
+{{/each}}
+
+{{#if leedScore}}
+LEED ANALYSIS RESULTS:
+- LEED Score: {{leedScore}}
+- Completion: {{completionPercentage}}%
+{{/if}}
+
+---
+Need help? Contact us at {{supportEmail}}
+
+© {{formatDate now "short"}} GREEN AI Platform. All rights reserved.
